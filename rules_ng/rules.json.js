@@ -1,20 +1,20 @@
 {
   "gfwlist": {
     "name": "gfwlist.gz",
-    "date": "2026-12-02 23:37",
-    "md5": "a3290f4f7d48e9c7268b10f28890fd7a",
-    "count": "6708"
+    "date": "2026-12-04 04:09",
+    "md5": "dc48946d1902c0971ae4c6f1f5ced2ac",
+    "count": "6709"
   },
   "chnlist": {
     "name": "chnlist.gz",
-    "date": "2026-12-02 23:37",
-    "md5": "18fef756d636155102b717dfc8f30b9a",
-    "count": "109782",
+    "date": "2026-12-04 04:09",
+    "md5": "1bd8636080d2134104e2a5ae7904270a",
+    "count": "109685",
     "note": "merged from dnsmasq-china-list"
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-02 23:37",
+    "date": "2026-12-04 04:09",
     "md5": "dc51d65eabefdfcfedfb60420690f437",
     "count": "6907",
     "count_ip": "357085624",
@@ -22,14 +22,14 @@
   },
   "chnroute6": {
     "name": "chnroute6.txt",
-    "date": "2026-12-02 23:37",
+    "date": "2026-12-04 04:09",
     "md5": "7913270fa08e20da6dc796f3682bf90f",
     "count": "2046",
     "source": "apnic"
   },
   "adslist": {
     "name": "adslist.gz",
-    "date": "2026-12-02 23:37",
+    "date": "2026-12-04 04:09",
     "md5": "c64707d3b314b4be80d83ceb1d21a4e1",
     "count": "108148",
     "source": "anti-ad",
@@ -67,19 +67,19 @@
   },
   "apple_china": {
     "name": "apple_china.txt",
-    "date": "2026-12-02 23:37",
+    "date": "2026-12-04 04:09",
     "md5": "4e4295f1172fca522bb78901aff78264",
     "count": "165"
   },
   "google_china": {
     "name": "google_china.txt",
-    "date": "2026-12-02 23:37",
+    "date": "2026-12-04 04:09",
     "md5": "9910b5e06dfcdb5a9be57e131dcc35d9",
     "count": "112"
   },
   "cdn_test": {
     "name": "cdn_test.txt",
-    "date": "2026-12-02 23:37",
+    "date": "2026-12-04 04:10",
     "md5": "19fa82eb6a5aaeecc40e0c3227a34ee7",
     "count": "93"
   }
